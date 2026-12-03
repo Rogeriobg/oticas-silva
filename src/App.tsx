@@ -5,6 +5,15 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import logoMaskUrl from './assets/images/óticas-silvia-logo-mask.png';
+import heroOpticsStore from './assets/images/hero_optics_store_1791464656175.jpg';
+import prescriptionGlasses from './assets/images/prescription_glasses_detail_1791464665460.jpg';
+import sunglassesLifestyle from './assets/images/sunglasses_lifestyle_1791464675453.jpg';
+import contactLensesCare from './assets/images/contact_lenses_care_1791464692378.jpg';
+import eyeExamRoom from './assets/images/eye_exam_room_1791464683692.jpg';
+import customer1 from './assets/images/customer_showcase_1_1791465843140.jpg';
+import customer2 from './assets/images/customer_showcase_2_1791465852524.jpg';
+import customer3 from './assets/images/customer_showcase_3_1791465863215.jpg';
+import customer4 from './assets/images/customer_showcase_4_1791465871728.jpg';
 import {
   Instagram,
   MapPin,
@@ -67,12 +76,7 @@ const OFFERS = [
 
 const BRANDS = ["Ray-Ban", "Oakley", "Vogue", "Ana Hickmann", "Grazi", "Emporio Armani"];
 
-const CUSTOMER_PHOTOS = [
-  "/src/assets/images/customer_showcase_1_1791465843140.jpg",
-  "/src/assets/images/customer_showcase_2_1791465852524.jpg",
-  "/src/assets/images/customer_showcase_3_1791465863215.jpg",
-  "/src/assets/images/customer_showcase_4_1791465871728.jpg",
-];
+const CUSTOMER_PHOTOS = [customer1, customer2, customer3, customer4];
 
 // --- Components ---
 
@@ -145,7 +149,7 @@ const ParallaxSection = () => {
         className="absolute inset-0 z-0"
       >
         <img
-          src="/src/assets/images/customer_showcase_3_1791465863215.jpg"
+          src={customer3}
           alt="Visão de Futuro"
           className="w-full h-[140%] object-cover brightness-50"
           referrerPolicy="no-referrer"
@@ -352,7 +356,7 @@ export default function App() {
           >
             <div className="relative aspect-[4/5] rounded-[60px] overflow-hidden shadow-2xl z-10 border-[12px] border-white">
               <img
-                src="/src/assets/images/hero_optics_store_1791464656175.jpg"
+                src={heroOpticsStore}
                 alt="Óticas Silvia Interior"
                 className="h-full w-full object-cover"
                 referrerPolicy="no-referrer"
@@ -399,7 +403,7 @@ export default function App() {
                 transition={{ duration: 0.5 }}
               >
                 <img
-                  src="/src/assets/images/prescription_glasses_detail_1791464665460.jpg"
+                  src={prescriptionGlasses}
                   alt="Óculos de Grau Premium"
                   className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                   referrerPolicy="no-referrer"
@@ -423,7 +427,7 @@ export default function App() {
             >
               <div className="relative aspect-[4/5] rounded-[48px] overflow-hidden shadow-2xl border-8 border-slate-50">
                 <img
-                  src="/src/assets/images/hero_optics_store_1791464656175.jpg"
+                  src={heroOpticsStore}
                   alt="Interior da Óticas Silvia em Ibirarema"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
@@ -507,9 +511,9 @@ export default function App() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             {[
-              { id: 'grau', title: 'Óculos de Grau', img: '/src/assets/images/prescription_glasses_detail_1791464665460.jpg', text: 'Design e precisão técnica.' },
-              { id: 'sol', title: 'Óculos de Sol', img: '/src/assets/images/sunglasses_lifestyle_1791464675453.jpg', text: 'Proteção UV com estilo.' },
-              { id: 'lentes', title: 'Lentes Premium', img: '/src/assets/images/contact_lenses_care_1791464692378.jpg', text: 'Tecnologia para sua visão.' },
+              { id: 'grau', title: 'Óculos de Grau', img: prescriptionGlasses, text: 'Design e precisão técnica.' },
+              { id: 'sol', title: 'Óculos de Sol', img: sunglassesLifestyle, text: 'Proteção UV com estilo.' },
+              { id: 'lentes', title: 'Lentes Premium', img: contactLensesCare, text: 'Tecnologia para sua visão.' },
             ].map((prod, idx) => (
               <motion.div
                 key={prod.id}
@@ -616,7 +620,7 @@ export default function App() {
             >
               <div className="aspect-[4/3] rounded-[40px] overflow-hidden shadow-2xl border-4 border-slate-50">
                 <img
-                  src="/src/assets/images/eye_exam_room_1791464683692.jpg"
+                  src={eyeExamRoom}
                   alt="Exame de Vista"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
@@ -624,7 +628,7 @@ export default function App() {
               </div>
               <div className="aspect-[4/3] rounded-[40px] overflow-hidden shadow-2xl border-4 border-slate-50">
                 <img
-                  src="/src/assets/images/hero_optics_store_1791464656175.jpg"
+                  src={heroOpticsStore}
                   alt="Loja Silvia"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                   referrerPolicy="no-referrer"
