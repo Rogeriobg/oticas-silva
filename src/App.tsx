@@ -922,14 +922,23 @@ export default function App() {
             </div>
           </div>
 
-          <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between gap-8 items-center">
-            <p className="text-[10px] font-bold uppercase tracking-widest text-slate-500">
-              © {new Date().getFullYear()} Óticas Silvia. Todos os direitos reservados.
-            </p>
-            <div className="flex gap-10 text-[10px] font-bold uppercase tracking-widest text-slate-500">
-              <a href="#" className="hover:text-white transition-colors">Privacidade</a>
-              <a href="#" className="hover:text-white transition-colors">Termos</a>
+          <div className="pt-12 border-t border-white/5 flex flex-col items-center justify-center gap-3 text-center">
+            <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-[10px] font-bold uppercase tracking-widest text-slate-500">
+              <p>© {new Date().getFullYear()} Óticas Silvia. Todos os direitos reservados.</p>
+              <div className="flex gap-10">
+                <a href="#" className="hover:text-white transition-colors">Privacidade</a>
+                <a href="#" className="hover:text-white transition-colors">Termos</a>
+              </div>
             </div>
+            <a
+              href="https://wa.me/5514996875174"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Falar com rdswebsites no WhatsApp"
+              className="text-[10px] font-bold uppercase tracking-widest text-slate-500 hover:text-white transition-colors"
+            >
+              rdswebsites.com.br
+            </a>
           </div>
         </div>
       </footer>
