@@ -35,7 +35,7 @@ import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion'
 
 // --- Constants ---
 const WHATSAPP_NUMBER = "5514998499841";
-const INSTAGRAM_URL = "https://www.instagram.com/oticassilvia.ibirarema_/";
+const INSTAGRAM_URL = "https://www.instagram.com/oticassilvia.ibirarema/";
 const ADDRESS = "Av. Ministro Salgado Filho, 88 — Centro — Ibirarema/SP";
 const GOOGLE_MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Oticas+Silvia+Ibirarema+Salgado+Filho+88";
 
@@ -657,14 +657,14 @@ export default function App() {
                   Nossos exames de vista são realizados por <span className="font-black underline">optometristas capacitados</span>, garantindo uma avaliação técnica e precisa da sua saúde visual.
                 </p>
               </div>
-              <p className="text-slate-600 text-lg mb-10 leading-relaxed max-w-2xl mx-auto">
+              <p className="text-slate-600 text-lg mb-10 leading-relaxed max-w-2xl mx-auto text-left">
                 Utilizamos equipamentos de última geração e processos certificados para garantir que cada par de óculos seja uma obra-prima de conforto.
               </p>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 max-w-4xl mx-auto mb-12">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 max-w-4xl mx-auto mb-12 text-left">
                 {SERVICES.map((s, i) => (
                   <motion.div
                     key={i}
-                    className="flex items-center justify-center gap-3 rounded-2xl bg-slate-50 px-4 py-4 text-center group hover:bg-blue-50 transition-colors"
+                    className="flex items-center justify-start gap-3 rounded-2xl bg-slate-50 px-4 py-4 text-left group hover:bg-blue-50 transition-colors"
                     initial={{ opacity: 0, y: 12 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
